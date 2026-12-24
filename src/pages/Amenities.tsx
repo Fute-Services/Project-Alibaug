@@ -11,7 +11,7 @@ import QuietCoastal from "../components/Amenities/quiet coastal";
 import LagoonCourt from "../components/Amenities/lagoon court";
 import CoastalGreen from "../components/Amenities/coastelgreen";
 import ActiveArena from "../components/Amenities/activearena";
-import logo from "../assets/Home/Coral reserve logo.png";
+import BrandMark from "../components/BrandMark";
 import compassImage from "../assets/Amenities/compass.png";
 
 
@@ -322,13 +322,7 @@ export default function Amenities() {
             <div ref={scrollRef} className="flex h-screen w-screen overflow-hidden justify-center items-center [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 <div className="relative w-full aspect-[1982/1024] shrink-0 lg:h-full lg:aspect-auto">
                     {/* ================= BRAND LOGO (top-left) ================= */}
-                    {/* Same treatment as HomePage: fixed height, w-auto keeps the
-                        wide ~12:1 wordmark crisp and undistorted. */}
-                    <img
-                        src={logo}
-                        alt="Coral Reserve"
-                        className="absolute top-4 left-10 md:top-5 md:left-16 lg:top-7 lg:left-24 z-50 h-[12px] md:h-[16px] lg:h-[19px] w-auto object-contain pointer-events-none select-none"
-                    />
+                    <BrandMark />
 
                     {/* Background Floor Plan Image */}
                     <img
