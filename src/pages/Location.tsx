@@ -1,5 +1,6 @@
 
 import LeftNavbar from "../components/Navbar/LeftNavbar";
+import HomeLink from "../components/HomeLink";
 // import { useState } from 'react'
 import Video1 from '../assets/Location/Hiranandani Sands MAP (2).mp4';
 import locationPoster from '../assets/Location/location_alibaug.webp';
@@ -29,6 +30,8 @@ export default function Location() {
                     </div>
                 </div>
             </div>
+
+            <HomeLink />
 
             {/* Left Navbar Placement */}
             <div className="absolute top-[48%] lg:top-[55%] left-[4%] md:left-[6%] z-[999] -translate-y-1/2 -translate-x-1/2 scale-[.5] md:scale-[.72] lg:scale-100">

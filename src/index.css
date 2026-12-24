@@ -165,3 +165,44 @@ body,
 
   .brand-mark.on-photo small { border-color: rgba(255, 255, 255, .85); }
 }
+
+/* Back to the Hiranandani Sands main interface, top right */
+.home-link {
+  position: fixed;
+  z-index: 50;
+  top: 14px;
+  right: clamp(12px, 2vw, 40px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  font: 600 12px 'Instrument Sans', sans-serif;
+  white-space: nowrap;
+  color: var(--rail-ink);
+  background: var(--rail-glass);
+  border: 1px solid rgba(255, 255, 255, .82);
+  box-shadow: 0 6px 18px rgba(5, 44, 45, .22);
+  transition: background .3s;
+}
+
+.home-link:hover {
+  background: #fffdf5;
+}
+
+.home-link:focus-visible {
+  outline: 2px solid var(--rail-ink);
+  outline-offset: -3px;
+}
+
+/* Icon only on small screens */
+.home-link span {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .home-link { width: auto; padding: 0 16px; }
+  .home-link span { display: inline; }
+}
