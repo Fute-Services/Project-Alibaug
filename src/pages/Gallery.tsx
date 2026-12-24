@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import backIcon from "../assets/back butten.png";
-import logo from "../assets/Home/Coral reserve logo.png";
+import BrandMark from "../components/BrandMark";
 
 // Import all gallery images
 import img1 from "../assets/Gallery/CAM 04 QUIET COSTAL RETREAT.webp";
@@ -124,11 +124,7 @@ export default function Gallery() {
                 <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40 pointer-events-none z-[2]" />
 
                 {/* Top Brand Logo (top-left, same as home page) */}
-                <img
-                    src={logo}
-                    alt="Coral Reserve"
-                    className="absolute top-4 left-10 md:top-5 md:left-16 lg:top-7 lg:left-24 z-[1000] h-[12px] md:h-[16px] lg:h-[19px] w-auto object-contain pointer-events-none select-none"
-                />
+                <BrandMark className="z-[1000]" onPhoto />
 
                 {/* Image Name / Title Card */}
                 <div className="absolute bottom-[36px] md:bottom-[54px] lg:bottom-[96px] left-1/2 -translate-x-1/2 z-[999] text-center pointer-events-none select-none">

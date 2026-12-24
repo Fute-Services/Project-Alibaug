@@ -57,10 +57,10 @@ const stage4Images = import.meta.glob(
   { eager: true, query: "?url", import: "default" }
 ) as Record<string, string>;
 
-// Stage 5: page videos (home intro + location map) — fetched fully into the
+// Stage 5: page video (location map) — fetched fully into the
 // HTTP cache so the <video> elements play instantly when their page opens.
 const stageVideos = import.meta.glob(
-  ["../assets/Home/Screen/*.mp4", "../assets/Location/*.mp4"],
+  ["../assets/Location/*.mp4"],
   { eager: true, query: "?url", import: "default" }
 ) as Record<string, string>;
 
